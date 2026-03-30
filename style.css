@@ -1,0 +1,188 @@
+
+/*Estilização geral*/
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    text-decoration: none;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+body {
+    font-size: 20px;
+    background-color: rgb(232, 232, 232);
+    background-image: url(imagens/background.jpg);
+    background-position: center;
+    background-size: cover;
+}
+
+.titulo {
+    text-align: center;
+    margin-bottom: 20px;
+    word-wrap: break-word;
+}
+
+.container {
+    max-width: 800px;
+    background-color: rgba(255, 255, 255, 0.61);
+    margin: 3rem auto;
+    border-radius: 10px;
+    padding: 3rem;
+    align-items: center;
+    justify-content: center;
+    display: flex;
+    box-shadow: 0.5rem 0.5rem 1rem rgba(0, 0, 0, 0.053);
+    flex-direction: column;
+    backdrop-filter: blur(10px);
+    border: rgb(255, 255, 255) 0.1rem solid;
+}
+
+.containerTarefas {
+    display: flex;
+    flex-direction: column;
+    gap: 1.25rem;
+}
+
+button {
+    padding: 0.5rem 0.5rem;
+    font-size: 1rem;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    transition: 0.3s;
+    color: rgb(90, 87, 97);
+    background-color: #e3e3e3;
+    border: none;
+    border-radius: 0.2rem;
+    flex-shrink: 0;
+    transition: 0.3s;
+}
+
+button:hover{
+    background-color: rgb(90, 87, 97);
+    color: #e3e3e3;
+}
+
+button i {
+    pointer-events: none;
+    font-weight: bold;
+}
+
+/*EStilização do formulário e tabela*/
+
+.interface {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 10px;
+    flex-wrap: wrap;
+}
+
+.interface input, .interface select {
+    flex: 1 1 auto;
+    padding: 0.5rem;
+}
+
+table {
+    width: 100% auto;
+    margin-top: 1rem;
+    margin-left: 1rem;
+    background-color: #ffffff;
+    border-radius: 8px;
+    overflow: hidden;
+}
+
+th, td {
+    padding: 0.4rem;
+    color: #757575;
+    border-bottom: 1px solid #ddd;
+    text-align: left;
+    align-items: center;
+    word-wrap: break-word; 
+    overflow-wrap: break-word;
+    font-size: 1rem;
+}
+
+.tabelaContainer {
+    overflow-x: auto;
+    
+}
+
+.tabelaContainer table {
+    width: 100%;
+    border-collapse: collapse;
+    table-layout: fixed;
+    min-width: 600px;
+    word-break: break-word;
+}
+
+.tabelaContainer table td button {
+    width: 100%;         
+    padding: 0.3rem;     
+    font-size: 0.9rem;   
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+    box-sizing: border-box;
+}
+
+#pesquisar {
+    min-width: 200px; 
+}
+
+/*Ajuste de tamanho da tabela */
+
+.tabelaContainer table td:nth-child(1), .tabelaContainer table th:nth-child(1) {
+    width: 20%; 
+}
+
+.tabelaContainer table td:nth-child(2), .tabelaContainer table th:nth-child(2) {
+    width: 50%; 
+}
+
+.tabelaContainer table td:nth-child(3), .tabelaContainer table th:nth-child(3) {
+    width: 15%; 
+}
+
+
+/* Estilização prioridade */
+
+.tituloTarefa.alta {
+    border-left: 0.4rem solid rgb(230, 101, 101);
+}
+
+.tituloTarefa.media {
+    border-left: 0.4rem solid rgb(247, 247, 140);
+}
+
+.tituloTarefa.baixa {
+    border-left: 0.4rem solid rgb(138, 211, 138);
+}
+
+/*Responsividade*/
+
+@media (max-width: 600px) {
+
+    .interface input, .interface select {
+        min-width: 100%; 
+    }
+
+    .interface button {
+        width: 100%; 
+    }
+
+    .tabelaContainer table {
+        min-width: 100%; 
+    }
+
+    .titulo {
+        font-size: 1.8rem;
+    }
+    
+    td, th {
+        font-size: 0.9rem;
+    }
+
+}
